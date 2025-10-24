@@ -1,0 +1,22 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with emerald green -->
+  <circle cx="90" cy="90" r="90" fill="#22c55e"/>
+  
+  <!-- Fork design -->
+  <g transform="translate(90, 90) scale(5)">
+    <!-- Handle -->
+    <rect x="-1" y="-8" width="2" height="12" fill="white" rx="1"/>
+    
+    <!-- Left tine -->
+    <rect x="-6" y="-8" width="2" height="8" fill="white" rx="1"/>
+    
+    <!-- Right tine -->
+    <rect x="4" y="-8" width="2" height="8" fill="white" rx="1"/>
+    
+    <!-- Middle tine -->
+    <rect x="-1" y="-12" width="2" height="4" fill="white" rx="1"/>
+  </g>
+  
+  <!-- Subtle ring -->
+  <circle cx="90" cy="90" r="85" stroke="white" stroke-width="2" fill="none" opacity="0.2"/>
+</svg>
